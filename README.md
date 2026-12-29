@@ -7,7 +7,7 @@ Spanish version: [README.es.md](README.es.md)
 
 | | |
 |---|---|
-| Plugin version | 1.0.0 |
+| Plugin version | 1.1.0 |
 | Server software | Spigot, Paper, Purpur |
 | Minecraft | 1.21.x (built against 1.21.11) |
 | Java | 21 or newer |
@@ -15,12 +15,13 @@ Spanish version: [README.es.md](README.es.md)
 
 ## Installation
 
-1. Stop the server.
-2. Remove the old NeoUHC jar from `plugins/`.
-3. Add `NeoUHC-1.0.0.jar` and start the server.
+1. Download `NeoUHC-1.1.0.jar`.
+2. Copy it into your server's `plugins/` folder.
+3. Start the server. The plugin creates its settings in `plugins/NeoUHC/config.yml`.
+4. To use Spanish, set `language: es` in that file and run `/uhc reload`.
 
-Your `config.yml` is kept when you update. New options work with their default values; to see them in the
-file, rename your config, restart and copy your changes over.
+To play your first match, have the players create teams with `/team create <name>`, then run `/uhc check`
+and `/uhc party start` as an admin.
 
 ## Commands
 
@@ -82,6 +83,9 @@ To keep it, edit `scenarios` in `config.yml`.
 
 - **Natural regeneration timer:** turns off 10 minutes after the start. The scoreboard counts down and a
   title warns everyone. Set it with `game.regen-disable-minutes` / `seconds` or `/uhc regen time`.
+- **UHC fishing rod:** hitting a player with the hook knocks them back, as in 1.8 combat. It works with
+  PvP on, does not affect teammates (unless friendly fire is on) and counts for the combat log. Adjust it in
+  `fishing-rod` in `config.yml`.
 - **Initial protection:** 30 seconds without damage.
 - **Tracker:** craft a player head with a compass. Right click shows the closest enemy.
 - **Anti-camping:** a team that stays within 30 blocks for 5 minutes (with PvP on) is revealed.
@@ -100,6 +104,9 @@ placeholders are listed in the file. `%regen_timer%` shows the regeneration coun
 `mvn package` with Java 21.
 
 ## Version history
+
+### 1.1.0
+- Added the UHC fishing rod: hooking a player now hits them and knocks them back.
 
 ### 1.0.0
 - First release.

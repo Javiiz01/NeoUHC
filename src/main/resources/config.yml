@@ -54,6 +54,12 @@ tab:
 # Show the team name before the player name in the chat
 chat-team-prefix: true
 
+# Fishing rod, UHC style: a hook that hits a player pushes them back (only with PvP on)
+fishing-rod:
+  enabled: true
+  knockback-horizontal: 0.4
+  knockback-vertical: 0.4
+
 # Combat log
 combat-log:
   enabled: true

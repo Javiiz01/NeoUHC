@@ -7,7 +7,7 @@ English version: [README.md](README.md)
 
 | | |
 |---|---|
-| Versión del plugin | 1.0.0 |
+| Versión del plugin | 1.1.0 |
 | Servidores | Spigot, Paper, Purpur |
 | Minecraft | 1.21.x (compilado contra 1.21.11) |
 | Java | 21 o superior |
@@ -15,12 +15,13 @@ English version: [README.md](README.md)
 
 ## Instalación
 
-1. Apaga el servidor.
-2. Borra el jar anterior de NeoUHC en `plugins/`.
-3. Copia `NeoUHC-1.0.0.jar` y enciende el servidor.
+1. Descarga `NeoUHC-1.1.0.jar`.
+2. Cópialo en la carpeta `plugins/` de tu servidor.
+3. Enciende el servidor. El plugin crea su configuración en `plugins/NeoUHC/config.yml`.
+4. Para usarlo en español, pon `language: es` en ese archivo y usa `/uhc reload`.
 
-Al actualizar se conserva tu `config.yml`. Las opciones nuevas funcionan con sus valores por defecto; para
-verlas en el archivo, renombra tu config, reinicia y copia tus cambios. Para español usa `language: es`.
+Para jugar tu primera partida, los jugadores crean equipos con `/team create <nombre>` y luego un
+administrador usa `/uhc check` y `/uhc party start`.
 
 ## Comandos
 
@@ -83,6 +84,9 @@ reinicio. Para que quede fijo, edita `scenarios` en `config.yml`.
 - **Temporizador de regeneración:** se desactiva 10 minutos después de empezar. La scoreboard muestra la
   cuenta atrás y un título avisa a todos. Se configura con `game.regen-disable-minutes` / `seconds` o
   `/uhc regen time`.
+- **Caña UHC:** al pegarle a un jugador con el anzuelo, recibe el golpe y sale empujado, como en el combate
+  de la 1.8. Funciona con PvP activo, no afecta a compañeros (salvo con fuego amigo) y cuenta para el combat
+  log. Se ajusta en `fishing-rod` en `config.yml`.
 - **Protección inicial:** 30 segundos sin daño.
 - **Rastreador:** cabeza de jugador con brújula. Clic derecho muestra al enemigo más cercano.
 - **Anti-camping:** si un equipo no sale de 30 bloques durante 5 minutos (con PvP activo), se revela.
@@ -101,6 +105,9 @@ están listados en el archivo. `%regen_timer%` muestra la cuenta atrás de regen
 `mvn package` con Java 21.
 
 ## Historial de versiones
+
+### 1.1.0
+- Añadida la caña UHC: el anzuelo ahora golpea y empuja al jugador.
 
 ### 1.0.0
 - Primera versión.

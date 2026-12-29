@@ -54,6 +54,7 @@ public final class NeoUHC extends JavaPlugin {
       this.registerGoldenHeadRecipe();
       this.getServer().getPluginManager().registerEvents(new GameListener(this), this);
       this.getServer().getPluginManager().registerEvents(new ScenarioListener(this), this);
+      this.getServer().getPluginManager().registerEvents(new RodListener(this), this);
       this.combatLog = new CombatLog(this);
       this.getServer().getPluginManager().registerEvents(this.combatLog, this);
       this.combatLog.start();
