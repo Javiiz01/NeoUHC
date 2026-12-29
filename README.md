@@ -7,7 +7,7 @@ Spanish version: [README.es.md](README.es.md)
 
 | | |
 |---|---|
-| Plugin version | 1.1.0 |
+| Plugin version | 1.1.1 |
 | Server software | Spigot, Paper, Purpur |
 | Minecraft | 1.21.x (built against 1.21.11) |
 | Java | 21 or newer |
@@ -15,7 +15,7 @@ Spanish version: [README.es.md](README.es.md)
 
 ## Installation
 
-1. Download `NeoUHC-1.1.0.jar`.
+1. Download `NeoUHC-1.1.1.jar`.
 2. Copy it into your server's `plugins/` folder.
 3. Start the server. The plugin creates its settings in `plugins/NeoUHC/config.yml`.
 4. To use Spanish, set `language: es` in that file and run `/uhc reload`.
@@ -85,7 +85,7 @@ To keep it, edit `scenarios` in `config.yml`.
   title warns everyone. Set it with `game.regen-disable-minutes` / `seconds` or `/uhc regen time`.
 - **UHC fishing rod:** hitting a player with the hook knocks them back, as in 1.8 combat. It works with
   PvP on, does not affect teammates (unless friendly fire is on) and counts for the combat log. Adjust it in
-  `fishing-rod` in `config.yml`.
+  `fishing-rod` in `config.yml`. Reeling in does not pull the player, and the rod lasts 1.5 times longer.
 - **Initial protection:** 30 seconds without damage.
 - **Tracker:** craft a player head with a compass. Right click shows the closest enemy.
 - **Anti-camping:** a team that stays within 30 blocks for 5 minutes (with PvP on) is revealed.
@@ -104,6 +104,12 @@ placeholders are listed in the file. `%regen_timer%` shows the regeneration coun
 `mvn package` with Java 21.
 
 ## Version history
+
+### 1.1.1
+- Reeling in a hooked player no longer pulls them.
+- The fishing rod lasts 1.5 times longer.
+- Hook hits on players register better.
+- The hook now flies faster when cast (`cast-speed`).
 
 ### 1.1.0
 - Added the UHC fishing rod: hooking a player now hits them and knocks them back.

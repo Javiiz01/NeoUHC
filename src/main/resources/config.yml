@@ -59,6 +59,14 @@ fishing-rod:
   enabled: true
   knockback-horizontal: 0.4
   knockback-vertical: 0.4
+  # How fast the hook flies when cast (1 = vanilla, from 0.5 to 3)
+  cast-speed: 1.5
+  # Extra reach around the player for the hook to register (in blocks)
+  hit-margin: 0.35
+  # true = reeling in a hooked player pulls them towards you (vanilla)
+  pull-players: false
+  # How many times longer the rod lasts (1 = vanilla)
+  durability-multiplier: 1.5
 
 # Combat log
 combat-log:

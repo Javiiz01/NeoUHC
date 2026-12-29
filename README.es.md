@@ -7,7 +7,7 @@ English version: [README.md](README.md)
 
 | | |
 |---|---|
-| Versión del plugin | 1.1.0 |
+| Versión del plugin | 1.1.1 |
 | Servidores | Spigot, Paper, Purpur |
 | Minecraft | 1.21.x (compilado contra 1.21.11) |
 | Java | 21 o superior |
@@ -15,7 +15,7 @@ English version: [README.md](README.md)
 
 ## Instalación
 
-1. Descarga `NeoUHC-1.1.0.jar`.
+1. Descarga `NeoUHC-1.1.1.jar`.
 2. Cópialo en la carpeta `plugins/` de tu servidor.
 3. Enciende el servidor. El plugin crea su configuración en `plugins/NeoUHC/config.yml`.
 4. Para usarlo en español, pon `language: es` en ese archivo y usa `/uhc reload`.
@@ -86,7 +86,8 @@ reinicio. Para que quede fijo, edita `scenarios` en `config.yml`.
   `/uhc regen time`.
 - **Caña UHC:** al pegarle a un jugador con el anzuelo, recibe el golpe y sale empujado, como en el combate
   de la 1.8. Funciona con PvP activo, no afecta a compañeros (salvo con fuego amigo) y cuenta para el combat
-  log. Se ajusta en `fishing-rod` en `config.yml`.
+  log. Se ajusta en `fishing-rod` en `config.yml`. Al recoger no acerca al jugador y la caña dura 1,5 veces
+  más.
 - **Protección inicial:** 30 segundos sin daño.
 - **Rastreador:** cabeza de jugador con brújula. Clic derecho muestra al enemigo más cercano.
 - **Anti-camping:** si un equipo no sale de 30 bloques durante 5 minutos (con PvP activo), se revela.
@@ -105,6 +106,12 @@ están listados en el archivo. `%regen_timer%` muestra la cuenta atrás de regen
 `mvn package` con Java 21.
 
 ## Historial de versiones
+
+### 1.1.1
+- Al recoger el anzuelo ya no se acerca al jugador.
+- La caña dura 1,5 veces más.
+- Los golpes del anzuelo se registran mejor.
+- El anzuelo ahora sale más rápido al lanzarlo (`cast-speed`).
 
 ### 1.1.0
 - Añadida la caña UHC: el anzuelo ahora golpea y empuja al jugador.
